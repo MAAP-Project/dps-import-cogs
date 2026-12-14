@@ -355,10 +355,12 @@ def test_invalid_config_is_rejected_before_listing(
             1,
             0,
             [
-                "Item biomass-source-A-32TPR-2026-01-01: "
-                "hh=32TPR/2026-01-01/source-A/gamma0_hh.tif, "
-                "hv=32TPR/2026-01-01/source-A/gamma0_hv.tif, "
-                "thumbnail=32TPR/2026-01-01/source-A/thumbnail.png"
+                (
+                    "Item biomass-source-A-32TPR-2026-01-01: "
+                    "hh=32TPR/2026-01-01/source-A/gamma0_hh.tif, "
+                    "hv=32TPR/2026-01-01/source-A/gamma0_hv.tif, "
+                    "thumbnail=32TPR/2026-01-01/source-A/thumbnail.png"
+                )
             ],
         ),
         (
@@ -367,8 +369,10 @@ def test_invalid_config_is_rejected_before_listing(
             1,
             0,
             [
-                "Item scene-1: raster=scene-1/raster.tif, "
-                "thumbnail=scene-1/thumbnail.png"
+                (
+                    "Item scene-1: raster=scene-1/raster.tif, "
+                    "thumbnail=scene-1/thumbnail.png"
+                )
             ],
         ),
         (
@@ -381,10 +385,14 @@ def test_invalid_config_is_rejected_before_listing(
             2,
             0,
             [
-                "Item happy-face-left: blue=left/blue.tif, "
-                "green=left/green.tif, red=left/red.tif",
-                "Item happy-face-right: blue=right/blue.tif, "
-                "green=right/green.tif, red=right/red.tif",
+                (
+                    "Item happy-face-left: blue=left/blue.tif, "
+                    "green=left/green.tif, red=left/red.tif"
+                ),
+                (
+                    "Item happy-face-right: blue=right/blue.tif, "
+                    "green=right/green.tif, red=right/red.tif"
+                ),
             ],
         ),
     ],

@@ -7,9 +7,9 @@ import re
 import shutil
 import tempfile
 from collections import defaultdict
+from collections.abc import Iterable
 from datetime import datetime
 from pathlib import Path, PurePosixPath
-from typing import Iterable
 from urllib.parse import quote, urlsplit, urlunsplit
 
 import obstore
