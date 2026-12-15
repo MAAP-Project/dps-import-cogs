@@ -108,13 +108,13 @@ def _load_config(config_path: Path | None, config_json: str | None = None) -> di
     else:
         return {}
     if not isinstance(value, dict):
-        raise ValueError("Config must be a JSON object")
+        raise TypeError("Config must be a JSON object")
     unknown = set(value) - _ALLOWED_CONFIG_FIELDS
     if unknown:
         raise ValueError(f"Unknown config field(s): {', '.join(sorted(unknown))}")
     pattern = value.get("path_pattern")
     if not isinstance(pattern, str):
-        raise ValueError("Config path_pattern must be a regex string")
+        raise TypeError("Config path_pattern must be a regex string")
     try:
         compiled = re.compile(pattern)
     except re.error as error:
@@ -153,7 +153,7 @@ def _load_config(config_path: Path | None, config_json: str | None = None) -> di
         raise ValueError("required_assets must be an array of strings")
     attachments = value.get("non_raster_assets", {})
     if not isinstance(attachments, dict):
-        raise ValueError("non_raster_assets must be an object keyed by extension")
+        raise TypeError("non_raster_assets must be an object keyed by extension")
     for extension, definition in attachments.items():
         if (
             not isinstance(extension, str)

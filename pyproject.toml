@@ -42,3 +42,9 @@ addopts = "-vv"
 [tool.ruff]
 
 [tool.ruff.format]
+
+[tool.ruff.lint]
+ignore = [
+  "FLY002",  # Prefer f-strings over str.format
+  "FURB162", # Timezone replacement
+]
