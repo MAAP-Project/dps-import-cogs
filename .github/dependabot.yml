@@ -9,7 +9,7 @@ updates:
         patterns:
           - "*"
     cooldown:
-      default-days: 30
+      default-days: 7
 
   - package-ecosystem: uv
     directory: /
@@ -19,8 +19,12 @@ updates:
       python-dependencies:
         patterns:
           - "*"
+      uv-security:
+        applies-to: security-updates
+        patterns:
+          - "*"
     cooldown:
-      default-days: 30
+      default-days: 7
 
   - package-ecosystem: pre-commit
     directory: /
@@ -31,4 +35,4 @@ updates:
         patterns:
           - "*"
     cooldown:
-      default-days: 30
+      default-days: 7
