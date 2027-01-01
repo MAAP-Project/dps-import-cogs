@@ -3,7 +3,7 @@
 
 repos:
   - repo: https://github.com/tsvikas/sync-with-uv
-    rev: v0.6.0
+    rev: v0.7.0
     hooks:
       - id: sync-with-uv
   - repo: https://github.com/pre-commit/mirrors-mypy
@@ -12,7 +12,7 @@ repos:
       - id: mypy
         additional_dependencies: [types-PyYAML]
   - repo: https://github.com/astral-sh/ruff-pre-commit
-    rev: v0.17.3
+    rev: v0.17.6
     hooks:
       - id: ruff
         args: [ --fix ]
